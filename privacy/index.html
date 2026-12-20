@@ -21,7 +21,7 @@
   <h2>The short version</h2>
   <p class="lede">WORDSCORE does not collect anything about you. There is no account, no sign-in, no
   analytics and no server. Everything the app knows &mdash; your players&rsquo; names, your games and your
-  settings &mdash; is stored on your own device and nowhere else.</p>
+  settings &mdash; is stored only on your own device.</p>
 </div>
 
 <h2>What the app stores, and where</h2>
@@ -31,8 +31,8 @@
   the app neither needs nor checks anything else.</li>
   <li><strong>Your games</strong> &mdash; the turns, the words played, the scores, and finished games kept
   for your history and statistics.</li>
-  <li><strong>Your settings</strong> &mdash; the challenge rule, the end-of-game rule, and the language of
-  the tile set.</li>
+  <li><strong>Your settings</strong> &mdash; the challenge rule, the end-of-game rule, the unseen-tile
+  tracker, the tile set, and how you prefer to enter a turn.</li>
 </ul>
 <p>Nothing in that list is transmitted anywhere. It is not backed up to us, because there is no
 &ldquo;us&rdquo; to back it up to. It may be included in your device&rsquo;s own backup (iCloud or Google), which is
@@ -48,8 +48,9 @@ You can also clear your saved games from inside the app without deleting it.</p>
   <li>No analytics, crash reporting or usage tracking of any kind.</li>
   <li>No advertising identifier, no device fingerprinting.</li>
   <li>No location, contacts, photos, microphone or camera access.</li>
-  <li>On Android the app requests exactly one permission, <strong>internet access</strong>, which is
-  required of any app of this kind. The app makes no network requests of its own.</li>
+  <li>On Android the app asks for no permission that gives it access to anything on your phone. The
+  framework the app is built with declares <strong>internet access</strong> by default; the app makes
+  no network requests of its own.</li>
   <li>No network requests. The word checker is a dictionary bundled inside the app, which is why it
   works with no signal.</li>
 </ul>
