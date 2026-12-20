@@ -62,3 +62,8 @@ footer {
   border-top: 1px solid var(--divider);
   color: var(--ink-soft); font-size: 0.9rem;
 }
+
+/* A temporary note standing where a real value will go. Deliberately quieter
+   than the surrounding text, not louder: .mail is bold because an address
+   deserves emphasis, and a placeholder does not. */
+.pending { font-style: italic; font-weight: 400; color: var(--ink-soft); }
